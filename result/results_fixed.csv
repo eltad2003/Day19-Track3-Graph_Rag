@@ -1,0 +1,91 @@
+question_id,question,graph_answer,flat_answer,graph_time_s,flat_time_s,graph_tokens,flat_tokens
+q1,Who founded OpenAI?,"Found fact: OpenAI FOUNDED_BY Sam Altman.
+Found fact: OpenAI FOUNDED_BY Elon Musk.
+Found fact: OpenAI FOUNDED_IN 2015.
+Found fact: OpenAI DEVELOPS AI models and GPT technology.",OpenAI was founded by Sam Altman and Elon Musk in 2015. OpenAI develops AI models and GPT technology.,0.0005428791046142578,4.100799560546875e-05,0,0
+q2,When was Google founded and who founded it?,"Found fact: Google FOUNDED_BY Larry Page.
+Found fact: Google FOUNDED_BY Sergey Brin.
+Found fact: Google FOUNDED_IN 1998.
+Found fact: Google is a technology company and BUILDS search engines.",Google was founded by Larry Page and Sergey Brin in 1998. Google is a technology company and builds search engines.,0.0002143383026123047,5.7220458984375e-05,0,0
+q3,Which companies were founded in the 1970s?,"Found fact: Intel FOUNDED_BY Gordon Moore.
+Found fact: Intel FOUNDED_BY Robert Noyce.
+Found fact: Intel FOUNDED_IN 1968.",Bill Gates served as Microsoft CEO until 2000. Gates later founded the Bill and Melinda Gates Foundation.,0.0001747608184814453,5.1021575927734375e-05,0,0
+q4,Name founders of Microsoft.,"Found fact: Microsoft FOUNDED_BY Bill Gates.
+Found fact: Microsoft FOUNDED_BY Paul Allen.
+Found fact: Microsoft FOUNDED_IN 1975.
+Found fact: Microsoft BUILDS developer tools and cloud services.",Microsoft was founded by Bill Gates and Paul Allen in 1975. Microsoft builds developer tools and cloud services.,0.0001456737518310547,6.532669067382812e-05,0,0
+q5,Which company develops AI models?,"Found fact: Google is a technology company and BUILDS search engines.
+Found fact: OpenAI FOUNDED_BY Sam Altman.
+Found fact: OpenAI FOUNDED_BY Elon Musk.
+Found fact: OpenAI FOUNDED_IN 2015.
+Found fact: OpenAI DEVELOPS AI models and GPT technology.",OpenAI was founded by Sam Altman and Elon Musk in 2015. OpenAI develops AI models and GPT technology.,0.0001773834228515625,4.410743713378906e-05,0,0
+q6,What products does Apple create?,"Found fact: Apple FOUNDED_BY Steve Jobs.
+Found fact: Apple FOUNDED_BY Steve Wozniak.
+Found fact: Apple FOUNDED_BY Ronald Wayne.
+Found fact: Apple FOUNDED_IN 1976.","Apple was founded by Steve Jobs, Steve Wozniak, and Ronald Wayne in 1976. Apple creates consumer electronics and computers.",0.00014853477478027344,4.291534423828125e-05,0,0
+q7,Who is Jeff Bezos and what company did he found?,Found fact: Google is a technology company and BUILDS search engines.,Jeff Bezos is the founder and executive chairman of Amazon. Bezos started Amazon as an online bookstore.,0.0001690387725830078,6.413459777832031e-05,0,0
+q8,Name all founders of NVIDIA.,"Found fact: NVIDIA FOUNDED_BY Jensen Huang.
+Found fact: NVIDIA FOUNDED_BY Chris Malachowsky.
+Found fact: NVIDIA FOUNDED_BY Curtis Priem.
+Found fact: NVIDIA FOUNDED_IN 1993.
+Found fact: Microsoft FOUNDED_BY Bill Gates.
+Found fact: Microsoft FOUNDED_BY Paul Allen.
+Found fact: Microsoft FOUNDED_IN 1975.
+Found fact: Microsoft BUILDS developer tools and cloud services.",Microsoft was founded by Bill Gates and Paul Allen in 1975. Microsoft builds developer tools and cloud services.,0.00019216537475585938,4.220008850097656e-05,0,0
+q9,When did Microsoft become a company and who started it?,"Found fact: OpenAI FOUNDED_BY Sam Altman.
+Found fact: OpenAI FOUNDED_BY Elon Musk.
+Found fact: OpenAI FOUNDED_IN 2015.
+Found fact: OpenAI DEVELOPS AI models and GPT technology.
+Found fact: Google is a technology company and BUILDS search engines.
+Found fact: Microsoft FOUNDED_BY Bill Gates.
+Found fact: Microsoft FOUNDED_BY Paul Allen.
+Found fact: Microsoft FOUNDED_IN 1975.
+Found fact: Microsoft BUILDS developer tools and cloud services.
+Found fact: Apple FOUNDED_BY Steve Jobs.
+Found fact: Apple FOUNDED_BY Steve Wozniak.
+Found fact: Apple FOUNDED_BY Ronald Wayne.
+Found fact: Apple FOUNDED_IN 1976.
+Found fact: Amazon FOUNDED_BY Jeff Bezos.
+Found fact: Amazon FOUNDED_IN 1994.
+Found fact: Meta FOUNDED_BY Mark Zuckerberg.
+Found fact: Meta FOUNDED_IN 2004.
+Found fact: Meta DEVELOPS social media platforms and virtual reality technology.
+Found fact: Tesla FOUNDED_BY Martin Eberhard.
+Found fact: Tesla FOUNDED_BY Marc Tarpenning.
+Found fact: Tesla FOUNDED_IN 2003.
+Found fact: NVIDIA FOUNDED_BY Jensen Huang.
+Found fact: NVIDIA FOUNDED_BY Chris Malachowsky.
+Found fact: NVIDIA FOUNDED_BY Curtis Priem.
+Found fact: NVIDIA FOUNDED_IN 1993.",Google was founded by Larry Page and Sergey Brin in 1998. Google is a technology company and builds search engines.,0.0004382133483886719,6.341934204101562e-05,0,0
+q10,List all companies founded in the 1990s mentioned in the corpus.,"Found fact: Intel FOUNDED_BY Gordon Moore.
+Found fact: Intel FOUNDED_BY Robert Noyce.
+Found fact: Intel FOUNDED_IN 1968.",Bill Gates served as Microsoft CEO until 2000. Gates later founded the Bill and Melinda Gates Foundation.,0.0001857280731201172,6.771087646484375e-05,0,0
+q11,What is Mark Zuckerberg's connection to Meta?,"Found fact: Google is a technology company and BUILDS search engines.
+Found fact: Meta FOUNDED_BY Mark Zuckerberg.
+Found fact: Meta FOUNDED_IN 2004.
+Found fact: Meta DEVELOPS social media platforms and virtual reality technology.",Mark Zuckerberg's Meta Platforms owns Instagram and WhatsApp. Meta has over 3 billion monthly active users across platforms.,0.0001747608184814453,5.078315734863281e-05,0,0
+q12,Who founded Tesla and when?,"Found fact: Tesla FOUNDED_BY Martin Eberhard.
+Found fact: Tesla FOUNDED_BY Marc Tarpenning.
+Found fact: Tesla FOUNDED_IN 2003.
+Found fact: Google is a technology company and BUILDS search engines.",Tesla was founded by Martin Eberhard and Marc Tarpenning in 2003. Tesla produces electric vehicles and renewable energy solutions.,0.0001537799835205078,4.1961669921875e-05,0,0
+q13,Which tech founders also founded other companies mentioned?,Found fact: Google is a technology company and BUILDS search engines.,"Elon Musk founded multiple companies including OpenAI, Tesla, and SpaceX. Musk is known for his ambitious technology goals.",0.0001380443572998047,5.53131103515625e-05,0,0
+q14,What services does Amazon provide through AWS?,"Found fact: Amazon FOUNDED_BY Jeff Bezos.
+Found fact: Amazon FOUNDED_IN 1994.",Amazon was founded by Jeff Bezos in 1994. Amazon provides e-commerce and cloud computing services through AWS.,0.000125885009765625,4.9591064453125e-05,0,0
+q15,Who are the people associated with Google's founding and what did they create?,"Found fact: Google FOUNDED_BY Larry Page.
+Found fact: Google FOUNDED_BY Sergey Brin.
+Found fact: Google FOUNDED_IN 1998.
+Found fact: Google is a technology company and BUILDS search engines.",Google and Microsoft are competing in cloud computing. Google Cloud Platform competes with Microsoft Azure.,0.00020170211791992188,7.772445678710938e-05,0,0
+q16,Name companies that compete in cloud computing.,"Found fact: Intel FOUNDED_BY Gordon Moore.
+Found fact: Intel FOUNDED_BY Robert Noyce.
+Found fact: Intel FOUNDED_IN 1968.",Google and Microsoft are competing in cloud computing. Google Cloud Platform competes with Microsoft Azure.,0.00015997886657714844,5.054473876953125e-05,0,0
+q17,What technology does NVIDIA produce and what does it power?,"Found fact: Google is a technology company and BUILDS search engines.
+Found fact: NVIDIA FOUNDED_BY Jensen Huang.
+Found fact: NVIDIA FOUNDED_BY Chris Malachowsky.
+Found fact: NVIDIA FOUNDED_BY Curtis Priem.
+Found fact: NVIDIA FOUNDED_IN 1993.",Meta was founded by Mark Zuckerberg in 2004. Meta develops social media platforms and virtual reality technology.,0.0001995563507080078,6.365776062011719e-05,0,0
+q18,Who is Elon Musk and list all his companies.,Found fact: Google is a technology company and BUILDS search engines.,"Elon Musk founded multiple companies including OpenAI, Tesla, and SpaceX. Musk is known for his ambitious technology goals.",0.0002243518829345703,7.891654968261719e-05,0,0
+q19,What happened to Bill Gates after his role at Microsoft?,"Found fact: Microsoft FOUNDED_BY Bill Gates.
+Found fact: Microsoft FOUNDED_BY Paul Allen.
+Found fact: Microsoft FOUNDED_IN 1975.
+Found fact: Microsoft BUILDS developer tools and cloud services.",Microsoft was founded by Bill Gates and Paul Allen in 1975. Microsoft builds developer tools and cloud services.,0.00021600723266601562,8.225440979003906e-05,0,0
+q20,Which founder served as startup accelerator CEO and for which company?,Found fact: Google is a technology company and BUILDS search engines.,Bill Gates served as Microsoft CEO until 2000. Gates later founded the Bill and Melinda Gates Foundation.,0.0001556873321533203,6.794929504394531e-05,0,0

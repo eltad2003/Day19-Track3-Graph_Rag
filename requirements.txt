@@ -1,0 +1,11 @@
+networkx>=3.0
+openai>=1.0.0
+chromadb>=0.3.28
+langchain>=0.0.300
+pandas>=1.5.0
+tqdm>=4.64.0
+matplotlib>=3.5.0
+faiss-cpu
+tiktoken>=0.4.0
+python-dotenv>=1.0.0
+pytest>=7.0.0

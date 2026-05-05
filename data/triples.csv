@@ -1,0 +1,34 @@
+doc_id,s,p,o
+doc1,OpenAI,FOUNDED_BY,Sam Altman
+doc1,OpenAI,FOUNDED_BY,Elon Musk
+doc1,OpenAI,FOUNDED_IN,2015
+doc1,OpenAI,DEVELOPS,AI models and GPT technology
+doc2,Google,FOUNDED_BY,Larry Page
+doc2,Google,FOUNDED_BY,Sergey Brin
+doc2,Google,FOUNDED_IN,1998
+doc2,Google is a technology company and,BUILDS,search engines
+doc3,Microsoft,FOUNDED_BY,Bill Gates
+doc3,Microsoft,FOUNDED_BY,Paul Allen
+doc3,Microsoft,FOUNDED_IN,1975
+doc3,Microsoft,BUILDS,developer tools and cloud services
+doc4,Apple,FOUNDED_BY,Steve Jobs
+doc4,Apple,FOUNDED_BY,Steve Wozniak
+doc4,Apple,FOUNDED_BY,Ronald Wayne
+doc4,Apple,FOUNDED_IN,1976
+doc5,Amazon,FOUNDED_BY,Jeff Bezos
+doc5,Amazon,FOUNDED_IN,1994
+doc6,Meta,FOUNDED_BY,Mark Zuckerberg
+doc6,Meta,FOUNDED_IN,2004
+doc6,Meta,DEVELOPS,social media platforms and virtual reality technology
+doc7,Tesla,FOUNDED_BY,Martin Eberhard
+doc7,Tesla,FOUNDED_BY,Marc Tarpenning
+doc7,Tesla,FOUNDED_IN,2003
+doc8,NVIDIA,FOUNDED_BY,Jensen Huang
+doc8,NVIDIA,FOUNDED_BY,Chris Malachowsky
+doc8,NVIDIA,FOUNDED_BY,Curtis Priem
+doc8,NVIDIA,FOUNDED_IN,1993
+doc9,IBM,FOUNDED_BY,Charles Ranlett Flint
+doc9,IBM,FOUNDED_IN,1911
+doc10,Intel,FOUNDED_BY,Gordon Moore
+doc10,Intel,FOUNDED_BY,Robert Noyce
+doc10,Intel,FOUNDED_IN,1968

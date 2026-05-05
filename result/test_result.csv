@@ -1,0 +1,5 @@
+question_id,question,graph_answer,flat_answer,graph_time_s,flat_time_s,graph_tokens,flat_tokens
+q1,Who founded OpenAI?,"Found fact: OpenAI FOUNDED_BY Sam Altman.
+Found fact: OpenAI FOUNDED_BY Elon Musk.
+Found fact: OpenAI FOUNDED_IN 2015.
+Found fact: OpenAI DEVELOPS AI models and GPT technology.",OpenAI was founded by Sam Altman and Elon Musk in 2015. OpenAI develops AI models and GPT technology.,0.0005295276641845703,0.19467854499816895,0,0
